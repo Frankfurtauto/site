@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FrankfurtAuto — Авто з Німеччини</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1f1722 0%, #10131a 55%, #0b0e14 100%);
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      padding: 36px 16px 48px;
+    }
+    .container {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .logo-wrap {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: #0b0b0c;
+      border: 2px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+    .subtitle {
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: #cfd6e2;
+      margin-bottom: 26px;
+      padding: 0 6px;
+    }
+    .links {
+      width: 100%;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 16px 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 600;
+      background: linear-gradient(90deg, #4fa4e8 0%, #2b7cd3 100%);
+      box-shadow: 0 6px 18px rgba(43, 124, 211, 0.28);
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+    .btn:active {
+      transform: scale(0.985);
+      filter: brightness(1.06);
+    }
+    .btn-left {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+    .icon {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      stroke: #ffffff;
+      fill: none;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .arrow {
+      width: 18px;
+      height: 18px;
+      stroke: rgba(255, 255, 255, 0.85);
+      fill: none;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #7b8494;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="logo-wrap">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMjQwIiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjI0MCI+CiAgPHJlY3Qgd2lkdGg9IjI0MCIgaGVpZ2h0PSIyNDAiIHJ4PSIxMjAiIGZpbGw9IiMwYjBiMGMiLz4KICA8cGF0aCBkPSJNNTIgMTE0IEM3NSA5NCwgMTI4IDkwLCAxODggMTEwIEMxNTUgMTAxLCAxMDIgMTAzLCA1MiAxMTQgWiIgZmlsbD0iI2U2MWMzOCIvPgogIDxwYXRoIGQ9Ik02OCAxMDIgQzk1IDgzLCAxNDggODIsIDE3OCA5OCBDMTQ4IDg5LCAxMDAgOTAsIDY4IDEwMiBaIiBmaWxsPSIjYzgxMDJlIi8+CiAgPHRleHQgeD0iMTIwIiB5PSIxMzYiIGZvbnQtZmFtaWx5PSJBcmlhbCBCbGFjaywgSW1wYWN0LCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iOTAwIiBmb250LXNpemU9IjIyIiBsZXR0ZXItc3BhY2luZz0iMS4yIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GUkFOS0ZVUlQ8L3RleHQ+CiAgPHRleHQgeD0iMTIwIiB5PSIxNTQiIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxMyIgbGV0dGVyLXNwYWNpbmc9IjMuNSIgZmlsbD0iI2QxZDVkYiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QVVUTzwvdGV4dD4KPC9zdmc+" alt="FrankfurtAuto Logo" />
+    </div>
+
+    <h1>FrankfurtAuto</h1>
+    <p class="subtitle">
+      Вітаємо Вас у нашій компанії FrankfurtAuto! Ми займаємось продажем автомобілів в Німеччині та по всій Європі. Якщо у Вас виникнуть питання — оберіть зручний для вас спосіб зв'язку, і ми з радістю надамо детальну консультацію.
+    </p>
+
+    <ul class="links">
+      <li>
+        <a class="btn" href="https://t.me/+0FIhuE1jmZwxZTE6">
+          <span class="btn-left">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            <span>Telegram канал</span>
+          </span>
+          <svg class="arrow" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </li>
+
+      <li>
+        <a class="btn" href="https://t.me/frankfurt_auto_zakaz_bot">
+          <span class="btn-left">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="3"/><path d="M12 2v6"/><circle cx="12" cy="2" r="1"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/><path d="M1 13h2"/><path d="M21 13h2"/></svg>
+            <span>Telegram Bot</span>
+          </span>
+          <svg class="arrow" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </li>
+
+      <li>
+        <a class="btn" href="https://docs.google.com/spreadsheets/d/1Du3rS0FexkLL3vzH4jBxfr7y5Iz9tVJ-wkZkk74UzUg/edit?usp=drivesdk">
+          <span class="btn-left">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></svg>
+            <span>Анкета</span>
+          </span>
+          <svg class="arrow" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </li>
+
+      <li>
+        <a class="btn" href="https://frankfurtauto.framer.website/">
+          <span class="btn-left">
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span>Сайт</span>
+          </span>
+          <svg class="arrow" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </li>
+
+      <li>
+        <a class="btn" href="https://wa.me/message/PHCDVZKQTPQWK1">
+          <span class="btn-left">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>WhatsApp</span>
+          </span>
+          <svg class="arrow" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </li>
+
+      <li>
+        <a class="btn" href="https://docs.google.com/document/d/1pze3SBrUSnvd1naqdQWwqB7Fega6lEnS/edit?usp=drivesdk&ouid=115541256761083980272&rtpof=true&sd=true">
+          <span class="btn-left">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Impressum / Datenschutz</span>
+          </span>
+          <svg class="arrow" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </li>
+    </ul>
+
+    <footer>© 2026 FrankfurtAuto</footer>
+  </main>
+</body>
+</html>
